@@ -1,1 +1,9 @@
-{ "cleanUrls": true, "headers": [{ "source": "/earth.wasm", "headers": [{ "key": "Content-Type", "value": "application/wasm" }] }] }
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": "site",
+  "cleanUrls": true,
+  "fluid": true,
+  "headers": [{ "source": "/earth.wasm", "headers": [{ "key": "Content-Type", "value": "application/wasm" }] }]
+}
