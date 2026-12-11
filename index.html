@@ -1,0 +1,5 @@
+<canvas id=c width=400 height=400 style="background:#000;display:block;margin:auto"></canvas><script>
+WebAssembly.instantiateStreaming(fetch('earth.wasm'),{env:{sinf:Math.sin,cosf:Math.cos,sqrtf:Math.sqrt}}).then(({instance:{exports:e}})=>{
+  const x=c.getContext('2d'),n=400,d=x.createImageData(n,n),p=new Uint32Array(d.data.buffer);
+  (function f(t){for(let k=0;k<n*n;k++)p[k]=e.px(k%n,k/n|0,n,t/3e3);x.putImageData(d,0,0);requestAnimationFrame(f)})(0)})
+</script>
