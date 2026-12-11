@@ -1,0 +1,9 @@
+{
+  "game": "wasm-earth",
+  "name": "WASM Earth",
+  "engine": { "name": "none" },
+  "test": { "command": ["node", "scripts/check.cjs"], "timeout": "30s", "memory": "128Mi" },
+  "keys": { "tiers": ["dev"], "device_limit": 3 },
+  "deploy": { "web": "." },
+  "light": { "wasm": "earth.wasm", "source": "earth.c", "export": "px" }
+}
