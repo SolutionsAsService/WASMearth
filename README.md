@@ -40,4 +40,4 @@ python3 -m http.server -d site     # http://localhost:8000
 
 ## Honest limits
 
-Like `pyEarth.py`, only outer rings are drawn (lakes are not cut out). The horizon is cut with a straight chord, so a polygon on the limb can be off by a few pixels. Checked in headless Chromium and by `scripts/check.cjs`; not deployed from here.
+South Sudan: the shapefile predates 2011, so `tools/make_world.py` swaps its single Sudan ring for Sudan and South Sudan from `tools/sudan.json` (Natural Earth 1:50m, public domain). The spin is a slow turn about the vertical axis (0.15 degrees per frame), not pyEarth.py's fast tumble. Like `pyEarth.py`, only outer rings are drawn (lakes are not cut out). The horizon is cut with a straight chord, so a polygon on the limb can be off by a few pixels. Checked in headless Chromium and by `scripts/check.cjs`; not deployed from here.

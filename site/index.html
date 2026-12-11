@@ -10,5 +10,5 @@ Promise.all([WebAssembly.instantiateStreaming(fetch('earth.wasm'),{env:{sin:Math
   c.onpointermove=e=>{const k=900/c.clientWidth;if(e.buttons==1){rx+=.5*e.movementY*k;ry+=.5*e.movementX*k}else if(e.buttons==2){cx+=e.movementX*k/50;cy-=e.movementY*k/50}};
   c.onwheel=e=>{e.preventDefault();Z=Math.min(200,Math.max(12,Z+(e.deltaY<0?-2:2)))};
   c.ondblclick=()=>spin^=1;onkeydown=e=>e.code=='Space'&&(e.preventDefault(),spin^=1);
-  (function f(){if(spin)rx+=.375,ry+=.375;e.frame(rx,ry,cx,cy,Z);x.putImageData(im,0,0);requestAnimationFrame(f)})()})
+  (function f(){if(spin)ry+=.15;e.frame(rx,ry,cx,cy,Z);x.putImageData(im,0,0);requestAnimationFrame(f)})()})
 </script>
